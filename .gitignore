@@ -1,0 +1,11 @@
+.venv/
+.virtualenv-app-data/
+.tmp/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store

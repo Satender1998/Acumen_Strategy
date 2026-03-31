@@ -1,0 +1,3 @@
+-r mock-server/requirements.txt
+-r pipeline-service/requirements.txt
+
